@@ -1,0 +1,31 @@
+(1) GNSS_pos.txt
+
+	1 - Time (hh:mm:ss)
+	2 - Easting (m)
+	3 - Northing (m)
+
+(2) SBL_obs.txt
+
+	1 - Time (hh:mm:ss)
+	2 - Range from Hydrophone 1 (m)
+	3 - Range from Hydrophone 2 (m)
+	4 - Range from Hydrophone 3 (m)
+	5 - Range from Hydrophone 4 (m)
+
+(3) USBL_obs.txt
+
+	1 - Time (hh:mm:ss)
+	2 - USBL system range (m)
+	3 - Angle from x-axis (degrees)
+	4 - Angle from y-axis (degrees)
+
+(4) Gyro_obs.txt
+
+	1 - Time (hh:mm:ss)
+	2 - Heading (degrees)
+
+(5) LBL_noise_01.txt and LBL_noise_02.txt
+
+	1 - Time (hh:mm:ss)
+	2 - Noise in x-axis (m)
+	3 - Noise in y-axis (m)
